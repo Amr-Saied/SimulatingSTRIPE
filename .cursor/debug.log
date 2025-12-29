@@ -1,0 +1,6 @@
+{"location":"product-list.ts:23","message":"ngOnInit called","data":{"sessionId":"debug-session","runId":"run1","hypothesisId":"D"},"timestamp":1767036844469}
+{"location":"product-list.ts:27","message":"loadProducts called","data":{"loading":false,"sessionId":"debug-session","runId":"run1","hypothesisId":"D"},"timestamp":1767036844469}
+{"location":"product.service.ts:15","message":"getProducts called","data":{"apiUrl":"https://localhost:7286/api/products","sessionId":"debug-session","runId":"run1","hypothesisId":"C"},"timestamp":1767036844470}
+{"location":"product-list.ts:35","message":"Error loading products","data":{"error":"Http failure response for https://localhost:7286/api/products: 0 Unknown Error","status":0,"url":"https://localhost:7286/api/products","sessionId":"debug-session","runId":"run1","hypothesisId":"C"},"timestamp":1767036846815}
+{"location":"product-list.ts:23","message":"ngOnInit called","data":{"sessionId":"debug-session","runId":"run1","hypothesisId":"D"},"timestamp":1767036863566}
+{"location":"product-list.ts:27","message":"loadProducts called","data":{"loading":false,"sessionId":"debug-session","runId":"run1","hypothesisId":"D"},"timestamp":1767036863568}
